@@ -36,27 +36,28 @@ Siga os passos abaixo para baixar e executar a aplicação localmente:
 ### 1. Clone o repositório
 Abra o terminal e rode:
 
-```bash
+```
 git clone [https://github.com/GabrielUnocc/gatepass-frontend-react.git](https://github.com/GabrielUnocc/gatepass-frontend-react.git)
-2. Entre na pasta do projeto
-Bash
+```
+
+### 2. Entre na pasta do projeto
+```
 
 cd gatepass-frontend-react
 (Nota: Verifique se o nome da pasta é exatamente este. Se você renomeou localmente, acesse a pasta correta).
-
-3. Instale as dependências
+```
+### 3. Instale as dependências
 Este comando vai baixar o React, Tailwind e todas as bibliotecas necessárias:
-
-Bash
-
+```
 npm install
-4. Execute o projeto
+```
+### 4. Execute o projeto
 Inicie o servidor de desenvolvimento:
 
-Bash
-
+```
 npm run dev
 O terminal irá mostrar um link local (geralmente http://localhost:5173/). Basta clicar nele ou abrir no seu navegador.
+```
 
 📂 Estrutura do Projeto
 src/
@@ -65,6 +66,7 @@ src/
   ├── styles/          # Configurações globais de CSS
   ├── App.jsx          # Configuração das Rotas e Menu Principal
   └── main.jsx         # Ponto de entrada da aplicação
+  
 🎨 Layout e Estilização
 O projeto utiliza Tailwind CSS. Caso queira editar as cores ou estilos, as classes utilitárias estão aplicadas diretamente nos arquivos .jsx dentro da pasta components.
 
